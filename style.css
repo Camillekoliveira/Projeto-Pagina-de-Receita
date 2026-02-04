@@ -9,7 +9,7 @@
 }
 
 body {
-  background-image: url(assets/bg-image.jpg);
+  background-image: url(assets/bg-image\ \(5\).jpg);
   background-size: cover;
 }
 
@@ -18,9 +18,9 @@ body {
   width: 800px;
   background-color: #F0E8C2;
   padding: 24px;
-  margin: auto;
+  margin: 48px auto 28px;
   box-sizing: border-box;
-
+  
 }
 
 img {
@@ -56,5 +56,16 @@ h1, h2 {
   color: #291B1A;
   line-height: 150%;
   margin-bottom: 4px;
+}
+
+footer{
+  color: #F0E8C2;
+  text-align: center;
+  font-size: 16px;
+  padding-bottom: 48px;
+}
+
+footer img {
+  vertical-align: middle;
 }
 
