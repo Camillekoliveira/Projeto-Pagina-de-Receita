@@ -1,26 +1,41 @@
 # 🍰 Projeto Página de Receita
 
-Este projeto é uma **página de receita** desenvolvida com **HTML e CSS**, com foco em praticar estruturação de conteúdo, semântica HTML e estilização básica com CSS.
+Este projeto consiste em uma **página de receita** desenvolvida com **HTML5 e CSS3**, com o objetivo de praticar a construção de interfaces web a partir de um layout pronto no Figma.
+
+---
 
 ## 🧾 Sobre o projeto
 
-A ideia do projeto é apresentar uma receita de forma clara e organizada, contendo informações como:
+A página apresenta uma receita de forma visualmente organizada e agradável, contendo:
+
 - Título da receita
 - Imagem ilustrativa
 - Lista de ingredientes
 - Modo de preparo
 
-É um projeto voltado para **estudo e prática**, ideal para quem está iniciando no desenvolvimento web.
+
+## 🎨 Design no Figma
+
+O layout deste projeto foi desenvolvido a partir de um design disponível no **Figma Community**, utilizado como referência para cores, tipografia, espaçamentos e organização visual.
+
+🔗 Link do design no Figma:  
+https://www.figma.com/design/cfNpYZMGx9leoXBITT5Pxk/P%C3%A1gina-de-receita--Community-
+
+---
 
 ## 🚀 Tecnologias utilizadas
 
 - HTML5  
 - CSS3  
 
+---
+
 ## 🎯 Objetivos de aprendizado
 
 - Estruturação correta de uma página HTML
 - Uso de tags semânticas
-- Estilização com CSS
+- Aplicação de estilos com CSS
 - Organização visual de informações
-- Boas práticas iniciais de front-end
+- Transformar um layout do Figma em código
+
+---
